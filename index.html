@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rajasthan, 16–22 December 2026</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--paper:#F6EFE4;--ink:#2A1F17;--muted:#66584B;--line:#DCCFBC;--card:#FFFBF4}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;overflow-x:hidden}
+:focus-visible{outline:3px solid #2C6AA0;outline-offset:2px}
+.bar{position:fixed;top:0;left:0;height:3px;width:0;background:#C4512B;z-index:50}
+.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(160deg,#7a4712,#2a1a10);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.2),rgba(20,12,6,.85))}
+.hero-in{position:relative;z-index:1;width:100%;max-width:72rem;margin:0 auto;padding:2rem 1.25rem 2.5rem;animation:rise .9s cubic-bezier(.22,1,.36,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.hero h1{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-weight:600;font-size:clamp(3.2rem,11vw,7.5rem);line-height:.92;letter-spacing:-.03em;margin:0}
+.hero p{max-width:34rem;font-size:1.1rem;margin:1rem 0 0;color:#fff}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin-top:1.75rem;font-size:.92rem;font-weight:500}
+.route .pt{display:inline-flex;align-items:center;gap:.45rem;padding:.3rem .75rem;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.route .pt svg{width:15px;height:15px;color:#F2B450}
+.route .ar{width:15px;height:15px;opacity:.75}
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,239,228,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:72rem;margin:0 auto;padding:.5rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem}
+#dayTabs{display:flex;gap:.25rem;overflow-x:auto;flex:1 1 100%;order:2;scrollbar-width:none}
+#dayTabs::-webkit-scrollbar{display:none}
+@media(min-width:760px){#dayTabs{flex:1 1 0;order:0;min-width:0}}
+.day-jump{flex:none;border:0;background:none;padding:.35rem .8rem;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--muted);cursor:pointer;font-family:inherit}
+.day-jump small{font-weight:500;margin-left:.35rem;opacity:.85}
+.day-jump:hover{background:rgba(0,0,0,.05)}
+.day-jump.on{background:var(--ink);color:var(--paper)}
+.seg{display:inline-flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:2px}
+@media(min-width:760px){.seg{margin-left:0}}
+.view-tab,.tool{border:0;background:none;font-family:inherit;font-size:.86rem;font-weight:600;color:var(--muted);padding:.3rem .85rem;border-radius:999px;cursor:pointer}
+.view-tab.on{background:var(--ink);color:var(--paper)}
+.tool{border:1px solid var(--line);display:inline-flex;align-items:center;gap:.4rem;position:relative}
+.tool.on::after{content:"";position:absolute;top:-2px;right:-2px;width:9px;height:9px;border-radius:50%;background:#C4512B}
+#filterPanel{display:none;border-top:1px solid var(--line)}
+#filterPanel.open{display:block}
+.fp-in{max-width:72rem;margin:0 auto;padding:.75rem 1.25rem;display:flex;flex-wrap:wrap;gap:.6rem .9rem;align-items:center}
+#searchInput{font:inherit;font-size:.92rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);width:15rem;max-width:100%}
+#categoryChips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{font:inherit;font-size:.84rem;font-weight:600;padding:.25rem .75rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.fp-in label{font-size:.88rem;font-weight:600;color:var(--muted);display:inline-flex;gap:.4rem;align-items:center;cursor:pointer}
+main{max-width:72rem;margin:0 auto;padding:1.25rem 1.25rem 5rem}
+.legend{font-size:.85rem;color:var(--muted);margin:0 0 .5rem}
+.day{display:grid;gap:1.5rem;padding:2.5rem 0;border-top:1px solid var(--line);scroll-margin-top:72px}
+@media(min-width:1024px){.day{grid-template-columns:20rem 1fr;gap:3.5rem}.side{position:sticky;top:84px;align-self:start}}
+.day-num{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-weight:600;font-size:5.5rem;line-height:.9;color:var(--c)}
+.when{font-weight:600;font-size:.95rem;color:var(--deep);margin-top:.6rem}
+.side h2{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.65rem;line-height:1.15;margin:.5rem 0;font-weight:600}
+.sum{color:var(--muted);font-size:.95rem;margin:0}
+.free{margin-top:1rem;padding:.5rem .8rem;background:var(--soft);color:var(--deep);border-radius:10px;font-size:.88rem;font-weight:600}
+.wear{margin-top:1.25rem;padding-left:.9rem;border-left:3px solid var(--c);font-size:.9rem;color:#4a3d32}
+.wear b{display:block;font-weight:600;color:var(--deep)}
+.wear div{margin-top:.5rem}
+.stop{display:grid;grid-template-columns:1.25rem 1fr;column-gap:.9rem}
+@media(min-width:640px){.stop{grid-template-columns:7.5rem 1.25rem 1fr}}
+.t{display:none;text-align:right;font-weight:600;font-size:.88rem;color:var(--deep);padding-top:.1rem;font-variant-numeric:tabular-nums}
+.t-m{font-weight:600;font-size:.88rem;color:var(--deep)}
+@media(min-width:640px){.t{display:block}.t-m{display:none}}
+.est{opacity:.65;margin-right:.15rem}
+.node{display:flex;flex-direction:column;align-items:center}
+.node i{width:12px;height:12px;border-radius:50%;background:var(--k);margin-top:.4rem;flex:none;box-shadow:0 0 0 4px var(--paper)}
+.node::after{content:"";flex:1;width:2px;background:var(--line);margin-top:2px}
+.stop:last-child .node::after{display:none}
+.body{padding-bottom:1.9rem;min-width:0}
+.cat{font-size:.82rem;font-weight:600;color:var(--kt)}
+.body h3{margin:.1rem 0 0;font-weight:600;font-size:1.08rem;line-height:1.3}
+.loc{font-size:.86rem;color:var(--muted);margin:.15rem 0 0}
+.desc{font-size:.93rem;color:#4a3d32;margin:.5rem 0 0;max-width:62ch}
+.tip{font-size:.88rem;font-style:italic;color:var(--deep);margin:.7rem 0 0;padding:.55rem .85rem;background:var(--soft);border-left:3px solid var(--c);border-radius:0 10px 10px 0;max-width:60ch}
+.major h3{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.7rem;letter-spacing:-.01em;margin-top:.2rem}
+.major .desc{font-size:1rem}
+.minor .desc,.minor .tip{font-size:.86rem}
+.phs{display:grid;gap:.6rem;margin-top:1rem}
+.phs.two{grid-template-columns:1fr 1fr}
+@media(max-width:520px){.phs.two{grid-template-columns:1fr}}
+.ph{position:relative;display:block;width:100%;border:0;padding:0;border-radius:14px;overflow:hidden;background:var(--soft,#E9DCC6);cursor:zoom-in;aspect-ratio:16/9}
+.phs.two .ph{aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img{transform:scale(1.04)}
+.ph span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .6rem;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:.82rem;text-align:left}
+.fhead h2{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:2rem;margin:.25rem 0;font-weight:600}
+.fhead p{max-width:60ch;color:var(--muted);margin:0 0 1.75rem}
+.fgrid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.fcard .ph{border-radius:0;aspect-ratio:16/10}
+.fcard .in{padding:1rem 1.1rem 1.25rem}
+.fcard h3{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.35rem;margin:.2rem 0 0;font-weight:600;line-height:1.25}
+.empty{padding:3rem 1rem;text-align:center;color:var(--muted)}
+.empty button{margin-top:.75rem;font:inherit;font-weight:600;padding:.4rem 1rem;border-radius:999px;border:0;background:var(--ink);color:var(--paper);cursor:pointer}
+.suggest .node i{background:var(--paper);border:2px dashed var(--k);box-sizing:border-box}
+.suggest .body{border:1.5px dashed var(--k);border-radius:14px;padding:.9rem 1rem 1rem;margin-bottom:1.75rem;background:rgba(194,69,122,.05)}
+.suggest .body h3{font-size:1.2rem}
+.suggest .t,.suggest .t-m{color:var(--muted)}
+.sugtag{display:block;font-size:.76rem;font-weight:600;color:var(--kt)}
+.fday{display:grid;gap:1.25rem 3rem;padding:2rem 0;border-top:1px solid var(--line)}
+@media(min-width:1024px){.fday{grid-template-columns:15rem 1fr}.fday-h{position:sticky;top:84px;align-self:start}.fday-top{flex-direction:column;align-items:flex-start;gap:.25rem!important}}
+.fday-top{display:flex;align-items:center;gap:1rem}
+.fday-note{margin-top:.9rem;font-size:.88rem;background:var(--soft);color:var(--deep);padding:.6rem .8rem;border-radius:10px}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.links a{display:inline-flex;align-items:center;gap:.4rem;font-size:.86rem;font-weight:600;color:var(--deep);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;text-decoration:none}
+.links a:hover{background:var(--soft)}
+.links svg{width:14px;height:14px}
+.check{font-size:.82rem;color:var(--muted);margin:.7rem 0 0}
+.fgrid.wide{grid-template-columns:1fr}
+@media(min-width:900px){.fgrid.wide .fcard.has-ph{flex-direction:row}.fgrid.wide .fcard.has-ph .ph{width:44%;flex:none;aspect-ratio:auto;min-height:15rem}}
+.fday-body .sub:first-child{margin-top:0}
+.fday-h .day-num{font-size:3.5rem}
+.fday-h b{display:block;font-size:1.15rem;color:var(--deep)}
+.fday-h small{font-size:.9rem;color:var(--muted)}
+.sub{margin:1.75rem 0 .9rem;font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.15rem;font-weight:600}
+.when-strip{display:flex;flex-wrap:wrap;gap:.4rem .5rem;margin-bottom:.8rem}
+.when-strip span{display:inline-flex;align-items:center;gap:.4rem;background:var(--soft);color:var(--deep);font-weight:700;font-size:.9rem;padding:.3rem .75rem;border-radius:999px;font-variant-numeric:tabular-nums}
+.when-strip svg{width:14px;height:14px}
+.fcard.sug{border:1.5px dashed var(--k);background:rgba(194,69,122,.04)}
+.otabs{display:flex;gap:.6rem;overflow-x:auto;padding:1.25rem 0 1rem;scrollbar-width:none}
+.otabs::-webkit-scrollbar{display:none}
+.otab{flex:none;min-width:7.2rem;text-align:left;font:inherit;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem .9rem;color:var(--ink)}
+.otab b{display:block;font-size:.95rem}
+.otab small{display:block;font-size:.8rem;color:var(--muted)}
+.otab .dots{display:flex;gap:4px;margin-top:.45rem}
+.otab .dots i{width:11px;height:11px;border-radius:50%;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 0 2.5px rgba(0,0,0,.12)}
+.otab.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.otab.on small{color:#E9DECD}
+.obody{display:grid;gap:1.5rem;padding-top:.5rem}
+@media(min-width:1024px){.obody{grid-template-columns:19rem 1fr;gap:3rem}.oside{position:sticky;top:84px;align-self:start}}
+.oside .pal{display:flex;gap:.5rem;margin:1rem 0}
+.pal i{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.climate{display:inline-flex;align-items:center;gap:.4rem;font-size:.86rem;font-weight:600;color:var(--deep);background:var(--soft);padding:.35rem .75rem;border-radius:999px;margin-top:.25rem}
+.climate svg,.slot svg{width:15px;height:15px}
+.look{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.15rem 1.25rem 1.3rem;margin-bottom:1.25rem}
+.look-h{display:flex;align-items:center;gap:.6rem .8rem;flex-wrap:wrap}
+.slot{display:inline-flex;align-items:center;gap:.4rem;background:var(--soft);color:var(--deep);font-weight:700;font-size:.85rem;border-radius:999px;padding:.3rem .8rem}
+.look h3{font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.4rem;font-weight:600;margin:0}
+.layers{margin-left:auto;display:flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--muted)}
+.layers i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.layers i.f{background:var(--c)}
+.feel{font-size:.88rem;color:var(--muted);margin:.35rem 0 0}
+.pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4rem,1fr));gap:.75rem;margin-top:1rem}
+.piece{border-radius:16px;padding:.8rem .6rem .85rem;text-align:center}
+.piece svg{width:66px;height:66px;display:block;margin:0 auto .45rem}
+.piece b{display:block;font-size:.86rem;line-height:1.25}
+.piece small{font-size:.76rem;color:var(--muted)}
+.onote{margin:.9rem 0 0;font-size:.9rem;color:#4a3d32}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bar" id="scrollProgressBar"></div>
+
+<header class="hero">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Jaisalmer_forteresse.jpg" alt="Sonar Fort rising over Jaisalmer" referrerpolicy="no-referrer" onerror="this.style.display='none'" />
+  <div class="hero-in">
+    <h1>Rajasthan</h1>
+    <p>16–22 December 2026. Seven days and six nights by rail and road through Jaisalmer, the Sam dunes and Jodhpur.</p>
+    <div class="route" aria-label="Route">
+      <span class="pt"><i data-lucide="train-front"></i>Bandra Terminus</span><i data-lucide="arrow-right" class="ar"></i>
+      <span class="pt"><i data-lucide="sun"></i>Jaisalmer</span><i data-lucide="arrow-right" class="ar"></i>
+      <span class="pt"><i data-lucide="tent"></i>Sam Sand Dunes</span><i data-lucide="arrow-right" class="ar"></i>
+      <span class="pt"><i data-lucide="landmark"></i>Jodhpur</span><i data-lucide="arrow-right" class="ar"></i>
+      <span class="pt"><i data-lucide="train-front"></i>Dadar Terminus</span>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="nav-in">
+    <div id="dayTabs"></div>
+    <div class="seg">
+      <button type="button" class="view-tab on" data-view="timeline">Timeline</button>
+      <button type="button" class="view-tab" data-view="freetime">Free time</button>
+      <button type="button" class="view-tab" data-view="outfits">Outfits</button>
+    </div>
+    <button type="button" id="filterBtn" class="tool" aria-expanded="false" aria-controls="filterPanel"><i data-lucide="sliders-horizontal" style="width:15px;height:15px"></i><span>Filter</span></button>
+  </div>
+  <div id="filterPanel"><div class="fp-in">
+    <input id="searchInput" type="search" placeholder="Search fort, hotel, train…" aria-label="Search the itinerary" />
+    <div id="categoryChips"></div>
+    <label><input id="bonusToggle" type="checkbox" checked /> Show optional suggestions</label>
+  </div></div>
+</nav>
+
+<main>
+  <p class="legend" id="legend"><span class="est">~</span> marks an estimated time. Dashed cards are optional suggestions for your free time and are not part of the fixed plan.</p>
+  <section id="timelineView"></section>
+  <section id="freeTimeView" class="hidden"></section>
+  <section id="outfitView" class="hidden"></section>
+</main>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="backToTopBtn" type="button" aria-label="Scroll to top" class="fixed bottom-5 right-5 z-30 hidden items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-amber-900 hover:bg-amber-800 text-white text-xs font-semibold shadow-lg transition-all">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+    <span class="hidden sm:inline">Top</span>
+  </button>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-slate-950/92 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <button id="lightboxClose" type="button" aria-label="Close photo viewer" class="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <button id="lightboxPrev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <button id="lightboxNext" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <div class="w-full max-h-[72vh] flex items-center justify-center overflow-hidden rounded-2xl bg-black/40 border border-white/10">
+        <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" class="max-h-[72vh] max-w-full w-auto h-auto object-contain" />
+      </div>
+      <div class="mt-4 text-center max-w-2xl px-2">
+        <div id="lightboxMeta" class="text-xs font-semibold uppercase tracking-wider text-amber-300"></div>
+        <h3 id="lightboxTitle" class="mt-1 text-lg sm:text-xl font-bold text-white"></h3>
+        <p id="lightboxDesc" class="mt-1 text-sm text-slate-300"></p>
+      </div>
+    </div>
+  </div>
+
+<script>
+    const TRIP_DAYS = [
+      {
+        day: 1,
+        date: "Wed, 16 Dec 2026",
+        shortDate: "16 Dec",
+        city: "Mumbai → Train",
+        theme: "amber",
+        headline: "Departure on Suryanagari SF Express",
+        summary: "Meet at Bandra Terminus and board the overnight Superfast Express to Jodhpur.",
+        freeTimeBadge: "Train Afternoon & Evening",
+        outfits: [
+          { label: "Train Travel", text: "Comfy cotton tee or hoodie + joggers/track pants + sneakers + light shawl for overnight AC coach chill." }
+        ],
+        stops: [
+          {
+            id: "d1-1",
+            time: "12:30 PM",
+            timingType: "Fixed",
+            title: "Meet at Bandra Terminus",
+            location: "Bandra Terminus (BDTS), Mumbai",
+            category: "Transit",
+            description: "Group assembly at Bandra Terminus 55 minutes prior to departure. Keep your ID and tickets handy before heading to the platform.",
+            tip: "Reach by 12:15 PM to beat Western Express Highway traffic.",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/d/de/Bandra_Terminus_-_Main_Building.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNV8iSB2bjpVeHch3-4nxvQfZLIFa5TfA7DI_8xtgEzgv58BM7q-Z6-O7O&s=10",
+                caption: "Bandra Terminus Main Building, Mumbai"
+              }
+            ]
+          },
+          {
+            id: "d1-2",
+            time: "01:25 PM",
+            timingType: "Fixed",
+            title: "Board 12480 Suryanagari SF Express",
+            location: "Mumbai → Jodhpur Junction",
+            category: "Transit",
+            description: "Train departs Bandra Terminus at 1:25 PM sharp for the overnight run across Gujarat into western Rajasthan.",
+            tip: "Charge phones and power banks early while coach sockets are free.",
+            photos: [
+              {
+                src: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcROZpm0-eqA6vd3AOQuWhgpnOCV1aLkJJ0VeY5F7-6726T5wX0e-wlp-n_uEuKD60XFdHnk6q6CagbUjsw",
+                thumb: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcROZpm0-eqA6vd3AOQuWhgpnOCV1aLkJJ0VeY5F7-6726T5wX0e-wlp-n_uEuKD60XFdHnk6q6CagbUjsw",
+                caption: "Superfast Express Coach (Indian Railways)"
+              }
+            ]
+          },
+          {
+            id: "d1-3",
+            time: "01:30 PM – 08:00 PM",
+            timingType: "Est.",
+            title: "On-Train Free Time",
+            location: "Aboard 12480 Suryanagari SF Express",
+            category: "Free Time",
+            description: "Unstructured afternoon and evening on the train—ideal for card games, music, resting up, and planning your Day 2 Jaisalmer market picks.",
+            tip: "Keep a jacket on top of your bag for the 5:00 AM Jodhpur arrival."
+          },
+          {
+            id: "d1-4",
+            time: "08:00 PM – Overnight",
+            timingType: "Est.",
+            title: "Packed Dinner & Overnight Journey",
+            location: "Aboard 12480 Suryanagari SF Express",
+            category: "Meals & Stay",
+            description: "Packed dinner served on board. Turn in early so you are rested for tomorrow's early-morning Jodhpur transfer.",
+            tip: "Set a 4:30 AM alarm to pack up before pulling into Jodhpur Junction."
+          }
+        ]
+      },
+      {
+        day: 2,
+        date: "Thu, 17 Dec 2026",
+        shortDate: "17 Dec",
+        city: "Jaisalmer",
+        theme: "amber",
+        headline: "Golden City Arrival, Sonar Fort & Market Evening",
+        summary: "Early arrival at Jodhpur, 5-hour drive to Jaisalmer, check-in at SKK The Fern Jaisalmer, fort & lake sightseeing, and your first official free evening.",
+        freeTimeBadge: "Official Free Time: 5:30 PM – 8:30 PM",
+        outfits: [
+          { label: "Day Sightseeing", text: "Breezy cotton/linen shirt or kurti + jeans/trousers + sneakers + sunglasses & cap." },
+          { label: "Evening Market", text: "Layer a light denim or bomber jacket over your day fit once the sun dips." }
+        ],
+        stops: [
+          {
+            id: "d2-1",
+            time: "05:00 AM",
+            timingType: "Fixed",
+            title: "Arrive at Jodhpur Junction & Board Bus",
+            location: "Jodhpur Junction Railway Station",
+            category: "Transit",
+            description: "Deboard 12480 Suryanagari SF Express at 5:00 AM and board the coach for the approx. 5-hour drive to Jaisalmer (breakfast en route).",
+            tip: "Early December mornings at Jodhpur station are chilly (~10–12°C)—keep your jacket on.",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/7/79/Jodhpur_Railway_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS15GXqcleqiWVLEyhKCo2EHcWMCjbBZFwcb_obvZBBtGntjMLvQLY3QuY&s=10",
+                caption: "Jodhpur Junction Railway Station"
+              }
+            ]
+          },
+          {
+            id: "d2-2",
+            time: "11:00 AM – 01:30 PM",
+            timingType: "Est.",
+            title: "Check-in & Lunch at SKK The Fern Jaisalmer",
+            location: "SKK The Fern Jaisalmer",
+            category: "Meals & Stay",
+            description: "Arrive in Jaisalmer, check in to SKK The Fern Jaisalmer, freshen up after the overnight journey, and enjoy lunch before afternoon sightseeing.",
+            tip: "Change into comfortable walking sneakers for the fort's stone lanes.",
+            photos: [
+              {
+                src: "https://cf.bstatic.com/xdata/images/hotel/max500/633198762.jpg?k=c981e505f618e745a9ef3e4df645a22bac9ef2f594b58ec40188bf452b0a6a26&o=&hp=1",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsYmV780sNlncDmxg5A3i0Z_yqeS3l6RsWuMTx5uXqXzkoOW0jh-VG2B4&s=10",
+                caption: "SKK The Fern Jaisalmer Courtyard"
+              }
+            ]
+          },
+          {
+            id: "d2-3",
+            time: "02:00 PM – 04:00 PM",
+            timingType: "Est.",
+            title: "Sonar Fort (Jaisalmer Fort)",
+            location: "Trikuta Hill, Jaisalmer",
+            category: "Sightseeing",
+            description: "Explore one of the world's very few living forts—golden yellow sandstone ramparts, ornate Jain temples, heritage lanes, and sweeping Golden City views.",
+            tip: "Stop by the cannon viewpoint inside the fort walls for panoramic golden-city photos.",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/4/47/Jaisalmer_forteresse.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp66ktM2ejh4fPfhheP8YCjx2KxKsNx_IbepG2dNRtkjhkLctKIO93R0Vs&s=10",
+                caption: "Sonar Fort (Jaisalmer Fort) rising over the Golden City"
+              }
+            ]
+          },
+          {
+            id: "d2-4",
+            time: "04:15 PM – 05:30 PM",
+            timingType: "Est.",
+            title: "Gadisar Lake",
+            location: "Gadisar Road, Jaisalmer",
+            category: "Sightseeing",
+            description: "Historic 14th-century artificial reservoir ringed by carved sandstone chhatris, shrines, and the Tilon Ki Pol gateway.",
+            tip: "Late afternoon golden hour reflects dramatically off the sandstone pavilions.",
+            photos: [
+              {
+                src: "https://fortrajwada.com/wp-content/uploads/2025/02/Gadisar-Lake-in-Jaisalmer-1.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcQt9YeyLKogDlrJZXge2DSwlGmXvqgTirhRS6yXOWV51AycT6YBmMRuk&s=10",
+                caption: "Gadisar Lake pavilions and boats in Jaisalmer"
+              }
+            ]
+          },
+          {
+            id: "d2-5",
+            time: "05:30 PM – 06:15 PM",
+            timingType: "Est.",
+            title: "Bonus Nearby: Patwon Ki Haveli & Salim Singh Ki Haveli",
+            location: "3–5 min walk (500 m) from Sonar Fort",
+            category: "Bonus Nearby",
+            description: "Two of Jaisalmer's most iconic 19th-century mansions—Patwon Ki Haveli's five connected sandstone facades and Salim Singh Ki Haveli's peacock-bracket roof.",
+            tip: "Interiors close around 6:00 PM—visit first right after sightseeing, then head to the bazaars!",
+            photos: [
+              {
+                src: "https://hblimg.mmtcdn.com/content/hubble/img/jaisalmer/mmt/activities/m_activities-jaisalmer-patwon-ki-haveli_l_400_640.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqNg_DmY_XQ6swuGdXPIhyK3IKyRr4F1JaeSfD91331QNYdp677kkM0f0&s=10",
+                caption: "Patwon Ki Haveli carved sandstone balconies"
+              },
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/1-salim-singh-ki-haveli-jaisalmer-rajasthan-attr-hero?qlt=82&ts=1727352768296",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR-JkM-4t0Eeo7NUF8xyCu09FwwmCEqEC55KU2wfOLTqFY6rM2z5m7UKM&s=10",
+                caption: "Salim Singh Ki Haveli peacock balconies"
+              }
+            ]
+          },
+          {
+            id: "d2-6",
+            time: "05:30 PM – 08:30 PM",
+            timingType: "Est.",
+            title: "Official Free Time: Local Market Shopping",
+            location: "Sadar Bazaar, Pansari Bazaar & Manak Chowk",
+            category: "Free Time",
+            description: "Wander Jaisalmer's colorful evening bazaars for mirror-work textiles, camel-leather bags, embroidered juttis, Rajasthani puppets, and silver trinkets.",
+            tip: "Pansari Bazaar and Sadar Bazaar stay lively till 8:30–9:30 PM; bargain politely.",
+            photos: [
+              {
+                src: "https://www.rajasthantourplanner.com/images/jaisalmerBhatia-Bazaar.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQya4b57Kojee0lBwOCA1XcHhu598G3SHTVzif5wT0y_p1d60QfPXYgfJg&s=10",
+                caption: "Jaisalmer Local Bazaar handicrafts, puppets & juttis"
+              }
+            ]
+          },
+          {
+            id: "d2-7",
+            time: "08:30 PM – Overnight",
+            timingType: "Est.",
+            title: "Dinner & Overnight Stay at SKK The Fern Jaisalmer",
+            location: "SKK The Fern Jaisalmer",
+            category: "Meals & Stay",
+            description: "Return to the hotel for dinner and overnight rest. Pack your bags tonight for tomorrow's post-breakfast check-out.",
+            tip: "Keep your warmest jacket, beanie, and party fit easy to reach for Sam Sand Dunes tomorrow."
+          }
+        ]
+      },
+      {
+        day: 3,
+        date: "Fri, 18 Dec 2026",
+        shortDate: "18 Dec",
+        city: "Jaisalmer → Sam",
+        theme: "amber",
+        headline: "War Museum, Kuldhara & Thar Desert Safari Camp",
+        summary: "From military history and abandoned ruins to dune bashing, camel safari, and folk dance at Mehar Adventure Luxury Safari Camp.",
+        freeTimeBadge: "Packed Day (Late-Night Stargazing)",
+        outfits: [
+          { label: "Day (Museum & Visit)", text: "Neat smart-casuals in earthy tones + comfortable sneakers + sunglasses." },
+          { label: "Evening (Safari & Party)", text: "Warm stylish layered fit—sweater or puffer jacket + jeans + beanie/muffler + closed shoes (desert drops below 8–10°C!)." }
+        ],
+        stops: [
+          {
+            id: "d3-1",
+            time: "08:00 AM – 09:00 AM",
+            timingType: "Est.",
+            title: "Breakfast & Check-out from SKK The Fern",
+            location: "SKK The Fern Jaisalmer",
+            category: "Meals & Stay",
+            description: "Have breakfast, check out of the Jaisalmer hotel, and load luggage onto the bus for the desert leg.",
+            tip: "Pack a small daypack with warm layers and lip balm for the evening dunes."
+          },
+          {
+            id: "d3-2",
+            time: "09:30 AM – 11:30 AM",
+            timingType: "Est.",
+            title: "Jaisalmer War Museum",
+            location: "Jaisalmer–Jodhpur Highway (NH 125)",
+            category: "Sightseeing",
+            description: "Indian Army museum honoring the 1965 and 1971 wars (including the Battle of Longewala), featuring Honour Walls, captured tanks, and Hunter aircraft.",
+            tip: "Don't miss the open-air display of armored vehicles and the 1971 Longewala gallery.",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Honour_Walls_at_Jaisalmer_War_Museum.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-dwsxMgCd4z__fibLvteIBGUWYMJtDx5wwzNKRWAuMcjmUtt-AA5Sfz0&s=10",
+                caption: "Honour Walls and memorial lawn at Jaisalmer War Museum"
+              }
+            ]
+          },
+          {
+            id: "d3-3",
+            time: "01:30 PM – 03:30 PM",
+            timingType: "Est.",
+            title: "After Lunch: Industrial Visit & Kuldhara Dead Village",
+            location: "Kuldhara (~18 km southwest of Jaisalmer)",
+            category: "Sightseeing",
+            description: "Complete your Industrial Visit after lunch, followed by Kuldhara—the famously abandoned 13th-century Paliwal Brahmin sandstone village with intact street grids and temple ruins.",
+            tip: "Climb the restored viewpoint house in Kuldhara for a sweeping shot across the ruins.",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kuldhara%2C_an_abandoned_village_%2830738705327%29.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLE_MF3TvV3lnJj59cP9FThCvSo4wheHhA9u_t3WYiqD1vR8olmv8VNQPu&s=10",
+                caption: "Sandstone ruins of Kuldhara abandoned village"
+              }
+            ]
+          },
+          {
+            id: "d3-4",
+            time: "05:00 PM – 07:00 PM",
+            timingType: "Est.",
+            title: "Sam Sand Dunes: Camel Safari & 4x4 Jeep Ride",
+            location: "Sam Sand Dunes (~1.5 hr drive from Jaisalmer)",
+            category: "Sightseeing",
+            description: "Arrive at Sam Sand Dunes for high-energy dune bashing in a 4x4 desert jeep and a golden-hour camel safari across the Thar sands.",
+            tip: "Hold onto phones and sunglasses during the jeep ride; sunset hits around 5:45 PM in mid-December.",
+            photos: [
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/sam-sand-dunes-jaisalmer-rajsthan-1-attr-hero?qlt=82&ts=1727352566377",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_P1dklakxM0aQNRTauHUDjUcxj5stnnE-j1yywxJBbhSFq7V-1rmUCGGF&s=10",
+                caption: "Camel safari across Sam Sand Dunes"
+              },
+              {
+                src: "https://rajputanacabs.b-cdn.net/wp-content/uploads/2021/09/jeep-safari-jaisalmer-1.webp",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnPKn5DojDNSQMsGYhIli883gCgajO7OCb631Zh5iwz5u1q6nj4LkDCVs&s=10",
+                caption: "4x4 Jeep dune bashing at Sam Sand Dunes"
+              }
+            ]
+          },
+          {
+            id: "d3-5",
+            time: "07:00 PM – 10:30 PM",
+            timingType: "Est.",
+            title: "Mehar Adventure Safari Camp: Tents, Folk Dance, Party & Dinner",
+            location: "Mehar Adventure - A Luxury Safari Camp, Sam",
+            category: "Meals & Stay",
+            description: "Check in to your desert tents at Mehar Adventure Luxury Safari Camp. Enjoy a vibrant Kalbeliya folk-dance show, group dance party, and Rajasthani dinner under the desert sky.",
+            tip: "After dinner, step just past the camp lights for crisp winter stargazing.",
+            photos: [
+              {
+                src: "https://d26dp53kz39178.cloudfront.net/media/uploads/products/Sam_Sand_Dunes_Desert_Safari_Camp_1-1693308948617.webp",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCkm8dO6yDE7teKYIbVkYZjRkrJy-sJZOhNNs13TYmS7b4lcOeTYGXnKY&s=10",
+                caption: "Mehar Adventure - A Luxury Safari Camp, Sam"
+              },
+              {
+                src: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=375%2Cheight=375%2Cdpr=2/tour_img/d0424ce454c7ef1427eea3efb9fd18bb8e7e2f5c88a83cbddc512dc871f0b9fa.jpeg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0SRVL0AQxU27O-AVl3bgeIMR1CjWoUHcf5WmZ0zn76GNvWCpXZzT79Qz0&s=10",
+                caption: "Traditional Kalbeliya folk dance at desert camp"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 4,
+        date: "Sat, 19 Dec 2026",
+        shortDate: "19 Dec",
+        city: "Jaisalmer → Jodhpur",
+        theme: "indigo",
+        headline: "Royal Cenotaphs & Drive to the Blue City",
+        summary: "Morning visits to Bada Bagh and Vyas Chhatri, followed by the 5-hour coach ride to Rudransh Inn By Apple Orchid Hotels in Jodhpur.",
+        freeTimeBadge: "Light Hotel Breather (~6:30 PM)",
+        outfits: [
+          { label: "Morning Cenotaphs", text: "Bold/contrasting tones (white, emerald, rust, or royal blue pop against golden sandstone) + light jacket." },
+          { label: "Afternoon 5-Hr Bus", text: "Relaxed, stretchy layers so you can nap comfortably on the highway." }
+        ],
+        stops: [
+          {
+            id: "d4-1",
+            time: "08:00 AM – 09:00 AM",
+            timingType: "Est.",
+            title: "Breakfast & Check-out from Mehar Adventure Camp",
+            location: "Mehar Adventure - A Luxury Safari Camp, Sam",
+            category: "Meals & Stay",
+            description: "Morning tea and breakfast at the camp, check out of your tents, and head back toward Jaisalmer's royal cenotaphs.",
+            tip: "Shake desert sand out of your shoes before boarding the bus."
+          },
+          {
+            id: "d4-2",
+            time: "09:45 AM – 11:00 AM",
+            timingType: "Est.",
+            title: "Bada Bagh Royal Cenotaphs",
+            location: "6 km north of Jaisalmer",
+            category: "Sightseeing",
+            description: "Garden complex of golden-sandstone domed chhatris built for Jaisalmer's Bhati Rajput Maharajas, set on a breezy ridge lined with windmills.",
+            tip: "Morning sun lights up the carved sandstone domes in warm gold.",
+            photos: [
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/2-bada-bagh-jaisalmer-rajasthan-attr-hero?qlt=82&ts=1727352613432",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiZxf6vf7LP6FasvfwTJ_k_GFaHcNBJzdSgUnapI5RW4cJADxO0sVV5OVT&s=10",
+                caption: "Sandstone royal cenotaphs at Bada Bagh, Jaisalmer"
+              }
+            ]
+          },
+          {
+            id: "d4-3",
+            time: "11:15 AM – 12:15 PM",
+            timingType: "Est.",
+            title: "Vyas Chhatri",
+            location: "Bada Bagh Road, Jaisalmer",
+            category: "Sightseeing",
+            description: "Ornate cluster of golden sandstone cenotaphs dedicated to Sage Vyas, perched on a hillock overlooking Jaisalmer Fort.",
+            tip: "Great final panoramic angle looking back at Sonar Fort before leaving Jaisalmer.",
+            photos: [
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/1-vyas-chattri-jaisalmer-rajasthan-attr-hero?qlt=82&ts=1727352519534",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7XG7eepddPZEQ-23xDWFftfwB6g0THBG7N-2Po0lxTYVet8q_HuJDbQ&s=10",
+                caption: "Carved sandstone domes of Vyas Chhatri"
+              }
+            ]
+          },
+          {
+            id: "d4-4",
+            time: "01:30 PM – 06:30 PM",
+            timingType: "Est.",
+            title: "After Lunch: Bus Drive to Jodhpur",
+            location: "Jaisalmer → Jodhpur (~5 hrs)",
+            category: "Transit",
+            description: "Lunch in Jaisalmer followed by the approx. 5-hour highway journey east to Jodhpur, Rajasthan's historic Blue City.",
+            tip: "Download a playlist or show ahead of time for stretches with weak highway signal."
+          },
+          {
+            id: "d4-5",
+            time: "06:30 PM – 08:30 PM",
+            timingType: "Est.",
+            title: "Check-in & Dinner at Rudransh Inn By Apple Orchid Hotels",
+            location: "Rudransh Inn By Apple Orchid Hotels, Jodhpur",
+            category: "Meals & Stay",
+            description: "Arrive in Jodhpur, check in to Rudransh Inn By Apple Orchid Hotels, take a breather after the drive, and enjoy dinner and overnight stay.",
+            tip: "Rest up well—Day 5 is your biggest Jodhpur sightseeing + free-time day!",
+            photos: [
+              {
+                src: "https://gos3.ibcdn.com/474da0e6-b724-4e28-b64e-5141474408c2.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXL2UYnt_cPoRlR4vFBWzlBn_OPNWTJjeGvUiV1FdDTL3dBfHiNvCibnw&s=10",
+                caption: "Rudransh Inn By Apple Orchid Hotels, Jodhpur"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 5,
+        date: "Sun, 20 Dec 2026",
+        shortDate: "20 Dec",
+        city: "Jodhpur",
+        theme: "indigo",
+        headline: "Mehrangarh Fort, Blue City & Ghanta Ghar Free Evening",
+        summary: "Iconic hilltop citadel, white-marble cenotaph, Bishnoi village crafts, and your best walking-distance free-time evening at Clock Tower.",
+        freeTimeBadge: "Official Free Time: 5:00 PM – 8:30 PM",
+        outfits: [
+          { label: "Day Forts & Marble", text: "Vibrant ethnic/fusion or crisp whites/yellows (pops against the Blue City & white marble!) + sturdy sneakers." },
+          { label: "Evening Market", text: "Slip on a light pullover or denim jacket for Ghanta Ghar & Toorji Ka Jhalra." }
+        ],
+        stops: [
+          {
+            id: "d5-1",
+            time: "09:30 AM – 11:45 AM",
+            timingType: "Est.",
+            title: "After Breakfast: Mehrangarh Fort",
+            location: "P.B # 165, The Fort, Jodhpur",
+            category: "Sightseeing",
+            description: "Towering 15th-century fort perched 400 feet above Jodhpur's Blue City—walk through Phool Mahal, Sheesh Mahal, royal palanquins, cannons, and panoramic blue-house terraces.",
+            tip: "If your group finishes early, Rao Jodha Desert Rock Park is just 800 m from the main fort gate (entry ₹100).",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/9/99/Mehrangarh_Fort_sanhita.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxTKcMhvZfRERp79zjyFWC4lcpjhbJZq_zoFgKfZbBm79NOHLBx7zBxH8&s=10",
+                caption: "Mehrangarh Fort towering over Jodhpur's Blue City"
+              }
+            ]
+          },
+          {
+            id: "d5-2",
+            time: "12:00 PM – 12:45 PM",
+            timingType: "Est.",
+            title: "Jaswant Thada",
+            location: "Lawaran, Jodhpur (1 km from Mehrangarh)",
+            category: "Sightseeing",
+            description: "Serene 1899 white-marble royal cenotaph known as the 'Taj Mahal of Marwar', with carved marble jali screens, tiered gardens, and a quiet lake.",
+            tip: "The terrace gives one of the cleanest unobstructed shots of Mehrangarh Fort behind you.",
+            photos: [
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/jaswant-thada-jodhpur-rajasthan-2-attr-hero?qlt=82&ts=1726660827967",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1K1WWklqyrBYtJosra7W-BpHEDniw7R_BaTdcRGoLbzCWmPqTHjmr_3b-&s=10",
+                caption: "White Makrana marble pavilions of Jaswant Thada"
+              }
+            ]
+          },
+          {
+            id: "d5-3",
+            time: "02:30 PM – 04:45 PM",
+            timingType: "Est.",
+            title: "After Lunch: Bishnoi Handicraft Village",
+            location: "Outskirts of Jodhpur",
+            category: "Sightseeing",
+            description: "Cultural stop showcasing traditional Marwari rural life—watch artisans hand-weave cotton dhurries (rugs), spin clay pottery, and craft local textiles.",
+            tip: "Great spot to pick up authentic handwoven dhurries directly from local weavers.",
+            photos: [
+              {
+                src: "https://gos3.ibcdn.com/f1db7be2537911e795bd025f77df004f.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXtC1U4dx_Vn2pWtIK6VtJ8fgnvEcGoScvkp977JFvVb1N25xW-ICTOWw&s=10",
+                caption: "Traditional painted mud huts at Bishnoi Village"
+              }
+            ]
+          },
+          {
+            id: "d5-4",
+            time: "05:00 PM – 08:30 PM",
+            timingType: "Est.",
+            title: "Official Free Time: Nai Sadak & Ghanta Ghar (Clock Tower)",
+            location: "Sardar Market, Ghanta Ghar, Jodhpur",
+            category: "Free Time",
+            description: "Explore Jodhpur's bustling Clock Tower square for Bandhani/Leheriya fabrics, spices, handicrafts, and iconic street food—Shahi Samosa first, then Makhaniya Lassi at Shri Mishrilal Hotel (open till 10 PM).",
+            tip: "Sunday Alert: Shahi Samosa Arora Namkeen closes around 6:00 PM on Sundays—hit it right when you arrive!",
+            photos: [
+              {
+                src: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jodhpur_Clock_Tower.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8esAqLRd7K6yUWx9S9O9fbNFX-bNq85VJn78k-bEFoXcAuZgxr_aJeKvy&s=10",
+                caption: "Ghanta Ghar (Clock Tower) in Old City Jodhpur"
+              }
+            ]
+          },
+          {
+            id: "d5-5",
+            time: "05:15 PM – 06:30 PM",
+            timingType: "Est.",
+            title: "Bonus Nearby: Toorji Ka Jhalra Stepwell & Stepwell Square",
+            location: "350 m (5-min walk) from Ghanta Ghar",
+            category: "Bonus Nearby",
+            description: "Stunning restored 18th-century red-sandstone stepwell surrounded by boutique cafes at Stepwell Square (open till 8:00 PM on Sundays). Free entry and ultra-photogenic.",
+            tip: "Go before full dark to see the geometric steps clearly, then stay as the evening lights come on.",
+            photos: [
+              {
+                src: "https://s7ap1.scene7.com/is/image/incredibleindia/toorji-ka-jhalra-jodhpur-rajasthan-1-attr-hero?qlt=82&ts=1726660819537",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBwtdEaADAjP0C-_m_SgHP6K9RhPlBlDG0nQHX8kVPWrwfVrBlNl00WlhQ&s=10",
+                caption: "Red sandstone steps of Toorji Ka Jhalra stepwell"
+              }
+            ]
+          },
+          {
+            id: "d5-6",
+            time: "08:30 PM – Overnight",
+            timingType: "Est.",
+            title: "Dinner & Overnight at Rudransh Inn By Apple Orchid Hotels",
+            location: "Rudransh Inn By Apple Orchid Hotels, Jodhpur",
+            category: "Meals & Stay",
+            description: "Return to Rudransh Inn for dinner and your final hotel night. Pack up for tomorrow morning's check-out.",
+            tip: "Keep your return train ticket and ID in an easy-to-reach pocket for Day 6 evening."
+          }
+        ]
+      },
+      {
+        day: 6,
+        date: "Mon, 21 Dec 2026",
+        shortDate: "21 Dec",
+        city: "Jodhpur → Train",
+        theme: "indigo",
+        headline: "Umaid Bhavan Palace, Mandore Garden & Return Train",
+        summary: "Royal palace museum, lush heritage gardens, a pre-train breather, and 8:00 PM departure from Bhagat Ki Kothi.",
+        freeTimeBadge: "Pre-Train Buffer (~5:00 PM – 7:00 PM)",
+        outfits: [
+          { label: "Day Palace & Gardens", text: "Neat smart-casuals (chinos/jeans + crisp top/shirt) for royal palace photos + sneakers." },
+          { label: "Night Return Train", text: "Swap into cozy joggers + hoodie before boarding 20483 BGKT DDR SF EXP." }
+        ],
+        stops: [
+          {
+            id: "d6-1",
+            time: "09:30 AM – 11:30 AM",
+            timingType: "Est.",
+            title: "After Breakfast & Check-out: Umaid Bhavan Palace Museum",
+            location: "Circuit House Road, Jodhpur",
+            category: "Sightseeing",
+            description: "One of the world's largest private residences built in golden Chittar sandstone. The museum showcases royal clocks, Art Deco interiors, palace history, and vintage classic cars.",
+            tip: "Don't miss the vintage car collection parked right outside the museum wing.",
+            photos: [
+              {
+                src: "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756523266.jpg?k=4c1c5d82e53cad6c6159a354663f9b44b9738602c58b9dda9ddd7f116cb0c85f&o=",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfc7N2rhPEUvZrhYt4SVFl16Ebj43Po_-Im5g5uTnngsZAS523o5i9Zi4&s=10",
+                caption: "Umaid Bhavan Palace and manicured lawns, Jodhpur"
+              }
+            ]
+          },
+          {
+            id: "d6-2",
+            time: "02:00 PM – 04:45 PM",
+            timingType: "Est.",
+            title: "After Lunch: Mandore Garden",
+            location: "Mandore (9 km north of Jodhpur)",
+            category: "Sightseeing",
+            description: "Ancient capital of Marwar featuring temple-styled red sandstone royal cenotaphs (devals), the Hall of Heroes, lush green lawns, and playful langurs.",
+            tip: "Hold onto snacks and loose sunglasses—the garden's langurs are famously bold!",
+            photos: [
+              {
+                src: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/d174f62f6123cc0772801cabd0735c19ed71428aa8476686dde76556927e7157.png",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0KHk0f17VeZZuHcXt9NaV2-pCHQ7ckTv8pDo2e4mM1mCHW3VTftjNHC4&s=10",
+                caption: "Red sandstone cenotaphs and greenery at Mandore Garden"
+              }
+            ]
+          },
+          {
+            id: "d6-3",
+            time: "05:00 PM – 07:00 PM",
+            timingType: "Est.",
+            title: "Pre-Train Buffer & Transfer to Bhagat Ki Kothi",
+            location: "En route → Bhagat Ki Kothi Railway Station",
+            category: "Free Time",
+            description: "Downtime buffer after Mandore Garden for quick tea/snacks, freshening up, and reaching Bhagat Ki Kothi station comfortably ahead of departure.",
+            tip: "Pick up extra drinking water and train snacks before entering the platform."
+          },
+          {
+            id: "d6-4",
+            time: "08:00 PM",
+            timingType: "Fixed",
+            title: "Board 20483 BGKT DDR SF EXP",
+            location: "Bhagat Ki Kothi (BGKT), Jodhpur → Dadar",
+            category: "Transit",
+            description: "Return Superfast Express departs at 8:00 PM sharp. Packed dinner served on board; overnight journey back to Mumbai.",
+            tip: "Check your coach position on the platform display board early.",
+            photos: [
+              {
+                src: "https://images.jdmagicbox.com/v2/comp/jodhpur/i3/0291px291.x291.170608222204.m1i3/catalogue/bhagat-ki-kothi-railway-station-basni-jodhpur-railway-station-48xu0nlu1e.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1tGkH2Owhdxs5AaO99aoxetJkve59JWzN0qZIvif7jFXgWvI1-foQmEtv&s=10",
+                caption: "Bhagat Ki Kothi Railway Station, Jodhpur"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 7,
+        date: "Tue, 22 Dec 2026",
+        shortDate: "22 Dec",
+        city: "Mumbai Arrival",
+        theme: "slate",
+        headline: "Packed Brunch & Arrival at Dadar Terminus",
+        summary: "Relaxed final morning on the train before pulling into Dadar Terminus just before 1:00 PM.",
+        freeTimeBadge: "Relaxed Train Morning",
+        outfits: [
+          { label: "Mumbai Arrival", text: "Light breathable tee + joggers/jeans (Mumbai afternoon will feel warm at ~30°C compared to Rajasthan!)." }
+        ],
+        stops: [
+          {
+            id: "d7-1",
+            time: "09:00 AM – 11:00 AM",
+            timingType: "Est.",
+            title: "Packed Brunch & Relaxed Morning on Train",
+            location: "Aboard 20483 BGKT DDR SF EXP",
+            category: "Meals & Stay",
+            description: "Packed brunch served on the train. Share trip photos with friends and pack up your berth before entering Mumbai suburbs.",
+            tip: "Coordinate pickup or local train/cab connections from Dadar ahead of time."
+          },
+          {
+            id: "d7-2",
+            time: "12:50 PM",
+            timingType: "Fixed",
+            title: "Arrival at Dadar Terminus",
+            location: "Dadar Terminus (DDR), Mumbai",
+            category: "Transit",
+            description: "Scheduled arrival at Dadar Terminus at 12:50 PM—your 7-day Rajasthan journey concludes!",
+            tip: "Double-check under-berth luggage racks before stepping off the train.",
+            photos: [
+              {
+                src: "https://images.jdmagicbox.com/v2/comp/mumbai/84/022p872184/catalogue/dadar-railway-station-dadar-east-mumbai-railway-station-mc6roy0fed.jpg",
+                thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ19Lee4-BggPB1FLuX27bdG1AoMqK6rmMmC1zArsH9qTaLtkJ01-MYEfxy&s=10",
+                caption: "Dadar Terminus Railway Station, Mumbai"
+              }
+            ]
+          }
+        ]
+      }
+    ];
+    // Flatten all photos for Lightbox navigation
+    const ALL_PHOTOS = [];
+    TRIP_DAYS.forEach(d => {
+      d.stops.forEach(s => {
+        if (Array.isArray(s.photos)) {
+          s.photos.forEach((p, i) => {
+            p.globalIdx = ALL_PHOTOS.length;
+            ALL_PHOTOS.push({
+              dayLabel: `Day ${d.day} • ${d.date}`,
+              time: s.time,
+              title: s.title,
+              caption: p.caption || s.title,
+              description: s.description,
+              src: p.src,
+              thumb: p.thumb
+            });
+          });
+        }
+      });
+    });
+
+const PAL = {
+  1: ["#5B5F73", "#2D3042", "#E4E5EC"],
+  2: ["#C58A2B", "#5A3A0C", "#F3E1BD"],
+  3: ["#C4512B", "#4A2A3F", "#F5D9CB"],
+  4: ["#2C6AA0", "#10294A", "#D5E4F1"],
+  5: ["#2C6AA0", "#10294A", "#D5E4F1"],
+  6: ["#2C6AA0", "#10294A", "#D5E4F1"],
+  7: ["#6B7782", "#26303A", "#E2E6E9"]
+};
+const CAT = {
+  "Sightseeing": { k: "var(--c)", t: "var(--deep)" },
+  "Free Time": { k: "#2E8B62", t: "#1F6B4C" },
+  "Bonus Nearby": { k: "#C2457A", t: "#A52F63" },
+  "Transit": { k: "#6B7C8C", t: "#4F5F6E" },
+  "Meals & Stay": { k: "#9A8A72", t: "#6F604B" }
+};
+const LABEL = { "Bonus Nearby": "Suggestions" };
+const CATEGORIES = ["All", "Sightseeing", "Free Time", "Bonus Nearby", "Transit", "Meals & Stay"];
+
+let state = { activeView: "timeline", activeDayScroll: 1, selectedCategory: "All", searchQuery: "", showBonus: true, lightboxIndex: 0, outfitDay: 1 };
+let daySpyObserver = null;
+const $ = id => document.getElementById(id);
+const pal = n => { const p = PAL[n] || PAL[1]; return `--c:${p[0]};--deep:${p[1]};--soft:${p[2]}`; };
+
+function renderDayTabs() {
+  $("dayTabs").innerHTML = TRIP_DAYS.map(d => `<button type="button" data-jump-day="${d.day}" class="day-jump ${state.activeDayScroll === d.day ? "on" : ""}">Day ${d.day}<small>${d.shortDate}</small></button>`).join("");
+}
+function renderCategoryChips() {
+  $("categoryChips").innerHTML = CATEGORIES.map(c => `<button type="button" data-cat="${c}" class="cat-chip chip ${state.selectedCategory === c ? "on" : ""}">${LABEL[c] || c}</button>`).join("");
+}
+function photoHtml(ps) {
+  if (!ps || !ps.length) return "";
+  return `<div class="phs ${ps.length > 1 ? "two" : "one"}">${ps.map(p => `<button type="button" data-photo-idx="${p.globalIdx}" class="open-lightbox ph" aria-label="Open photo: ${p.caption}"><img src="${p.src}" data-fallback="${p.thumb || ""}" alt="${p.caption}" referrerpolicy="no-referrer" loading="lazy" /><span>${p.caption}</span></button>`).join("")}</div>`;
+}
+function stopHtml(s) {
+  const cs = CAT[s.category] || CAT["Sightseeing"];
+  const sug = s.category === "Bonus Nearby";
+  const major = !sug && ((s.photos && s.photos.length) || s.category === "Sightseeing");
+  const t = sug ? `<span class="sugtag">Suggested</span>${s.time}` : (s.timingType === "Est." ? '<span class="est" title="Estimated time">~</span>' : "") + s.time;
+  return `<div class="stop ${sug ? "suggest" : major ? "major" : "minor"}" style="--k:${cs.k};--kt:${cs.t}">
+    <div class="t">${t}</div><div class="node"><i></i></div>
+    <div class="body"><div class="t-m">${t}</div><div class="cat">${sug ? "Optional suggestion, not part of the fixed plan" : s.category}</div>
+      <h3>${s.title}</h3><p class="loc">${s.location}</p><p class="desc">${s.description}</p>
+      ${s.tip ? `<p class="tip">${s.tip}</p>` : ""}${photoHtml(s.photos)}</div></div>`;
+}
+function renderTimelineView() {
+  const q = state.searchQuery.trim().toLowerCase();
+  const days = TRIP_DAYS.map(d => ({ ...d, stops: d.stops.filter(s => {
+    if (!state.showBonus && s.category === "Bonus Nearby") return false;
+    if (state.selectedCategory !== "All" && s.category !== state.selectedCategory) return false;
+    if (q && !`${s.title} ${s.location} ${s.description} ${s.time} ${s.tip} ${d.city} ${d.date}`.toLowerCase().includes(q)) return false;
+    return true;
+  }) })).filter(d => d.stops.length);
+  const c = $("timelineView");
+  if (!days.length) {
+    c.innerHTML = `<div class="empty">No stops match these filters.<br><button id="clearFiltersBtn" type="button">Clear filters</button></div>`;
+    $("clearFiltersBtn").addEventListener("click", () => {
+      state.selectedCategory = "All"; state.searchQuery = ""; state.showBonus = true;
+      $("searchInput").value = ""; $("bonusToggle").checked = true; renderAll();
+    });
+    return;
+  }
+  c.innerHTML = days.map(d => `<article id="day-${d.day}" data-day-section="${d.day}" class="day" style="${pal(d.day)}">
+    <aside class="side"><div class="day-num">${String(d.day).padStart(2, "0")}</div>
+      <div class="when">${d.date}<br>${d.city}</div><h2>${d.headline}</h2><p class="sum">${d.summary}</p>
+      <div class="free">${d.freeTimeBadge}</div>
+      <div class="wear"><b>What to wear</b>${d.outfits.map(o => `<div><b>${o.label}</b>${o.text}</div>`).join("")}</div></aside>
+    <div class="stops">${d.stops.map(stopHtml).join("")}</div></article>`).join("");
+  attachImageFallbacks(c); setupObservers(); lucide.createIcons();
+}
+const gm = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const CLOCK = TRIP_DAYS.flatMap(d => d.stops).find(x => x.title.includes("Ghanta Ghar")).photos[0];
+const EXTRA_IDEAS = {
+  2: [
+    { title: "Evening puppet show at the Desert Culture Centre", time: "6:30 PM or 7:30 PM show", location: "Gadisar Road, opposite Gadisar Lake",
+      description: "A half-hour show of traditional Rajasthani string puppets with English commentary, in a museum right across from the lake you visit earlier in the day. The ticket also covers the small folk-culture museum.",
+      tip: "Arrive about 15 minutes early for a good seat, then head back to the bazaars before dinner.",
+      check: "Two evening shows are commonly reported, with tickets around ₹200 including the museum. Times can vary. I found no online booking page, so expect to buy tickets at the venue.",
+      links: [["map", "Open in Maps", gm("Desert Culture Centre and Museum, Gadisar Road, Jaisalmer")], ["info", "Lonely Planet listing", "https://www.lonelyplanet.com/india/rajasthan/jaisalmer/attractions/desert-cultural-centre-museum/a/poi-sig/449665/356465"]] },
+    { title: "Nathmal Ki Haveli facade", time: "any time (exterior)", location: "Near Patwon Ki Haveli, about 500 m from Sonar Fort",
+      description: "A 19th-century mansion built by two architect brothers who reportedly worked on opposite sides of the facade at the same time, so the two halves almost match but not quite. Carved stone elephants flank the entrance.",
+      tip: "The street-side view takes 15 to 20 minutes and fits neatly beside the Patwon Ki Haveli visit.",
+      check: "Incredible India lists interior hours as 10 AM to 5 PM, and other sites differ, so your evening window is likely after closing. Plan on the exterior.",
+      links: [["map", "Open in Maps", gm("Nathmal Ki Haveli, Jaisalmer")], ["info", "Official Incredible India page", "https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer/nathmal-ki-haveli"]],
+      photos: [{ src: "https://commons.wikimedia.org/wiki/Special:FilePath/Jaisalmer-Nathmal_ki_Haveli-03-20131010.jpg?width=1200", thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Jaisalmer-Nathmal_ki_Haveli-03-20131010.jpg?width=600", caption: "Nathmal Ki Haveli, Jaisalmer. Photo: Daniel Villafruela, Wikimedia Commons" }] }
+  ],
+  5: [
+    { title: "Makhaniya lassi at Shri Mishrilal Hotel", time: "5:00 PM – 8:30 PM", location: "Southern gate of Sardar Market, beside Ghanta Ghar",
+      description: "A shop open since 1927 and known for makhaniya lassi, a thick yoghurt drink flavoured with saffron and rose water, plus rabri and pede. It sits right by the clock tower, so it needs no detour from your free time there.",
+      tip: "Expect a queue in the evening. Have it before dinner rather than after.",
+      check: "Recent reviews mention around ₹50 a glass. Prices and hours change, so confirm locally.",
+      links: [["map", "Open in Maps", gm("Shri Mishrilal Hotel, Sardar Market, Jodhpur")], ["info", "Incredible India food guide", "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/a-lip-smacking-culinary-journey-of-jodhpur"]],
+      photos: [{ src: CLOCK.src, thumb: CLOCK.thumb, caption: "Ghanta Ghar, the clock tower beside the market where this shop sits" }] },
+    { title: "Mirchi bada and kachori snack stop", time: "5:00 PM – 8:30 PM", location: "Janta Sweet Home on Nai Sarak, and Shahi Samosa near the Clock Tower",
+      description: "Jodhpur's signature snacks: mirchi bada (a stuffed, fried chilli fritter), pyaaz kachori and syrupy mawa kachori. Janta Sweet Home is on Nai Sarak, right where your free time is planned.",
+      tip: "Eat kachoris hot, and share a few plates so you can try all three.",
+      check: "Janta Sweet Home has limited seating, so expect to eat standing.",
+      links: [["map", "Janta Sweet Home", gm("Janta Sweet Home, Nai Sarak, Jodhpur")], ["map", "Shahi Samosa", gm("Shahi Samosa Arora Namkeen, Clock Tower Road, Jodhpur")]] },
+    { title: "Lac bangles at Tripolia Bazaar", time: "early in your window", location: "Tripolia Bazaar, near Mehrangarh Fort",
+      description: "Known for lac bangles in bright resin set with mirrors and stones, plus brassware and textiles. Bangle-makers shape the lac over a flame, which is worth watching. Juttis are the speciality of nearby Mochi Bazaar.",
+      tip: "Bangle sets are light and easy to pack as gifts.",
+      check: "Opening hours differ across listings and Day 5 is a Sunday, so ask your driver whether it is open before you go.",
+      links: [["map", "Open in Maps", gm("Tripolia Bazaar, Jodhpur")]] }
+  ],
+  6: [
+    { title: "Pick up sweets and namkeen for the journey", time: "5:00 PM – 7:00 PM", location: "Clock Tower area: Shri Mishrilal Hotel and Janta Sweet Home",
+      description: "If the buffer before the train allows a short old-city stop, mawa kachori and pede are the local classics to take along, and gathia is a savoury option.",
+      tip: "Ask for everything to be boxed and keep it in your day bag rather than the suitcase.",
+      check: "The old city is a detour from the station. Leave enough time for the transfer before the 8:00 PM departure.",
+      links: [["map", "Shri Mishrilal Hotel", gm("Shri Mishrilal Hotel, Sardar Market, Jodhpur")], ["map", "Janta Sweet Home", gm("Janta Sweet Home, Nai Sarak, Jodhpur")]] }
+  ]
+};
+Object.keys(EXTRA_IDEAS).forEach(k => { const d = TRIP_DAYS.find(x => String(x.day) === k); EXTRA_IDEAS[k].forEach(i => (i.photos || []).forEach(ph => {
+  ph.globalIdx = ALL_PHOTOS.length;
+  ALL_PHOTOS.push({ dayLabel: `Day ${d.day} • ${d.date}`, time: i.time, title: i.title, caption: ph.caption, description: i.description, src: ph.src, thumb: ph.thumb || "" });
+})); });
+const LINKS_BY_TITLE = [
+  ["Local Market Shopping", [["map", "Sadar Bazaar on Maps", gm("Sadar Bazaar, Jaisalmer")], ["map", "Manak Chowk on Maps", gm("Manak Chowk, Jaisalmer")]]],
+  ["Nai Sadak", [["map", "Ghanta Ghar on Maps", gm("Ghanta Ghar Clock Tower, Jodhpur")], ["map", "Nai Sarak on Maps", gm("Nai Sarak, Jodhpur")]]],
+  ["Patwon", [["map", "Patwon Ki Haveli", gm("Patwon Ki Haveli, Jaisalmer")], ["map", "Salim Singh Ki Haveli", gm("Salim Singh Ki Haveli, Jaisalmer")]]],
+  ["Toorji", [["map", "Toorji Ka Jhalra on Maps", gm("Toorji Ka Jhalra, Jodhpur")]]],
+  ["Pre-Train Buffer", [["map", "Bhagat Ki Kothi station on Maps", gm("Bhagat Ki Kothi Railway Station, Jodhpur")]]]
+];
+const linksHtml = i => { const L = i.links || (LINKS_BY_TITLE.find(([k]) => i.title.includes(k)) || [])[1];
+  return L ? `<div class="links">${L.map(([t, label, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer"><i data-lucide="${t === "map" ? "map-pin" : "external-link"}"></i>${label}</a>`).join("")}</div>` : ""; };
+const reusePhoto = i => i.title === "On-Train Free Time" ? TRIP_DAYS[0].stops[1].photos[0] : null;
+const DAY_NOTES = { 5: "Day 5 falls on a Sunday. Listings disagree on whether Sardar Market and Nai Sarak shops close on Sundays, so keep one food idea below as a fallback." };
+
+function renderFreeTimeView() {
+  const byDay = TRIP_DAYS.map(d => ({ d, free: d.stops.filter(x => x.category === "Free Time"),
+    sug: d.stops.filter(x => x.category === "Bonus Nearby").concat((EXTRA_IDEAS[d.day] || []).map(x => ({ ...x, category: "Bonus Nearby", extra: true }))) }))
+    .filter(x => x.free.length || x.sug.length);
+  const card = (d, i, sug) => { const cs = CAT[i.category]; const ph = (i.photos && i.photos[0]) || reusePhoto(i);
+    return `<div class="fcard ${sug ? "sug" : ""} ${ph ? "has-ph" : ""}" style="--k:${cs.k};--kt:${cs.t}">
+      ${ph ? `<button type="button" data-photo-idx="${ph.globalIdx}" class="open-lightbox ph"><img src="${ph.src}" data-fallback="${ph.thumb || ""}" alt="${ph.caption}" referrerpolicy="no-referrer" loading="lazy" /></button>` : ""}
+      <div class="in"><div class="when-strip"><span><i data-lucide="calendar"></i>${d.date}</span><span><i data-lucide="clock"></i>${sug ? "Suggested " : ""}${i.time}</span></div>
+      <div class="cat">${sug ? (i.extra ? "Extra idea for this free time" : "Optional suggestion for this free time") : "Free time window"}</div>
+      <h3>${i.title}</h3><p class="loc">${i.location}</p><p class="desc">${i.description}</p>${i.tip ? `<p class="tip">${i.tip}</p>` : ""}
+      ${i.check ? `<p class="check">Check before you go: ${i.check}</p>` : ""}${linksHtml(i)}</div></div>`; };
+  $("freeTimeView").innerHTML = `<div class="fhead" style="padding-top:1.5rem"><h2>Free time and nearby ideas</h2>
+    <p>Free windows are the parts of your plan that are yours to spend. Dashed cards are optional suggestions for those windows. They are not scheduled, so pick whichever you like.</p></div>
+    ${byDay.map(({ d, free, sug }) => `<section class="fday" style="${pal(d.day)}">
+      <div class="fday-h"><div class="fday-top"><span class="day-num">${String(d.day).padStart(2, "0")}</span><div><b>${d.date}</b><small>Day ${d.day}, ${d.city}</small></div></div>
+        ${DAY_NOTES[d.day] ? `<p class="fday-note">${DAY_NOTES[d.day]}</p>` : ""}</div>
+      <div class="fday-body">
+        ${free.length ? `<div class="fgrid wide">${free.map(i => card(d, i, false)).join("")}</div>` : ""}
+        ${sug.length ? `<h4 class="sub">Ideas to add if you have time</h4><div class="fgrid">${sug.map(i => card(d, i, true)).join("")}</div>` : ""}
+      </div></section>`).join("")}`;
+  attachImageFallbacks($("freeTimeView")); lucide.createIcons();
+}
+
+function attachImageFallbacks(root) {
+      root.querySelectorAll("img[data-fallback]").forEach(img => {
+        img.addEventListener("error", function onErr() {
+          const fb = img.getAttribute("data-fallback");
+          if (fb && img.src !== fb) {
+            img.src = fb;
+          } else {
+            img.removeEventListener("error", onErr);
+            { const t = img.closest(".ph"); if (t) t.style.display = "none"; else img.classList.add("opacity-0"); }
+          }
+        });
+      });
+    }
+
+function setupObservers() {
+  if (daySpyObserver) daySpyObserver.disconnect();
+  if (!("IntersectionObserver" in window)) return;
+  daySpyObserver = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const n = parseInt(e.target.getAttribute("data-day-section"), 10);
+    if (!Number.isNaN(n) && state.activeDayScroll !== n) { state.activeDayScroll = n; renderDayTabs(); }
+  }), { rootMargin: "-25% 0px -60% 0px", threshold: 0.01 });
+  document.querySelectorAll("[data-day-section]").forEach(s => daySpyObserver.observe(s));
+}
+    function openLightbox(idx) {
+      if (idx < 0 || idx >= ALL_PHOTOS.length) return;
+      state.lightboxIndex = idx;
+      const p = ALL_PHOTOS[idx];
+      const modal = document.getElementById("lightboxModal");
+      const img = document.getElementById("lightboxImg");
+      img.setAttribute("data-fallback", p.thumb || "");
+      img.src = p.src;
+      img.alt = p.caption;
+      document.getElementById("lightboxMeta").textContent = `${p.dayLabel} • ${p.time} • Photo ${idx + 1} of ${ALL_PHOTOS.length}`;
+      document.getElementById("lightboxTitle").textContent = p.caption;
+      document.getElementById("lightboxDesc").textContent = p.description;
+      modal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightboxModal").classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    function stepLightbox(delta) {
+      const next = (state.lightboxIndex + delta + ALL_PHOTOS.length) % ALL_PHOTOS.length;
+      openLightbox(next);
+    }
+
+const GARMENT = {
+  tee: '<path d="M22 8 L8 16 L13 27 L20 24 V54 H44 V24 L51 27 L56 16 L42 8 C40 13 36 15 32 15 C28 15 24 13 22 8Z"/>',
+  jacket: '<path d="M22 8 L7 17 L10 50 L19 50 L21 29 V55 H43 V29 L45 50 L54 50 L57 17 L42 8 C40 13 36 15 32 15 C28 15 24 13 22 8Z"/><path d="M32 15 V55" fill="none"/>',
+  pants: '<path d="M20 7 H44 L47 57 H35 L32 25 L29 57 H17 Z"/>',
+  shoe: '<path d="M6 40 C16 40 19 31 24 31 L29 37 C35 39 44 37 49 43 C55 45 58 47 58 51 V53 H6 Z"/><path d="M6 49 H58" fill="none"/>',
+  glasses: '<rect x="5" y="24" width="23" height="17" rx="7"/><rect x="36" y="24" width="23" height="17" rx="7"/><path d="M28 30 H36" fill="none"/>',
+  cap: '<path d="M10 40 C10 18 48 18 48 40 Z"/><path d="M42 40 H62 V45 H42 Z"/>',
+  beanie: '<path d="M12 40 C12 16 52 16 52 40 Z"/><rect x="10" y="40" width="44" height="9" rx="3"/><circle cx="32" cy="14" r="5"/>',
+  scarf: '<path d="M14 12 H50 V28 H40 V56 H27 V28 H14 Z"/><path d="M27 40 H40" fill="none"/>'
+};
+const TYPE_LABEL = { tee: "Top", jacket: "Layer", pants: "Bottoms", shoe: "Shoes", glasses: "Eyewear", cap: "Headwear", beanie: "Headwear", scarf: "Wrap" };
+const SNK = ["shoe", "Sneakers", "#EDEAE4"];
+const OUTFITS = {
+  1: { palette: ["#6B7280", "#CBB89D", "#B4553A", "#3B3F4A"], tip: "Keep the shawl in your day bag, because AC coaches get cold overnight.", looks: [
+    { slot: "Night", icon: "train-front", title: "Overnight train", feel: "AC coach chill", layers: 2, pieces: [["tee", "Cotton tee", "#CBB89D"], ["jacket", "Hoodie", "#6B7280"], ["pants", "Joggers or track pants", "#3B3F4A"], SNK, ["scarf", "Light shawl", "#B4553A"]] } ] },
+  2: { palette: ["#E9DDC0", "#3F5683", "#B5542C", "#5C80AA"], climate: "Jaisalmer in December runs about 7 to 31°C", tip: "Carry the jacket for after sunset, when the sun dips fast.", looks: [
+    { slot: "Day", icon: "sun", title: "Sonar Fort and sightseeing", feel: "Warm sun, breezy fabrics", layers: 1, pieces: [["tee", "Cotton or linen shirt", "#E9DDC0"], ["pants", "Jeans or trousers", "#3F5683"], SNK, ["glasses", "Sunglasses", "#2B2B2B"], ["cap", "Cap", "#B5542C"]] },
+    { slot: "Evening", icon: "sunset", title: "Market evening", feel: "Add a layer once the sun dips", layers: 3, pieces: [["tee", "Same day shirt", "#E9DDC0"], ["pants", "Same jeans", "#3F5683"], ["jacket", "Light denim or bomber jacket", "#5C80AA"]] } ] },
+  3: { palette: ["#A55A33", "#8A7A5C", "#2F3A4F", "#7A2E3A"], climate: "Jaisalmer in December runs about 7 to 31°C", tip: "Desert nights drop below 8 to 10°C, so closed shoes and a beanie matter.", looks: [
+    { slot: "Day", icon: "sun", title: "War Museum and Kuldhara", feel: "Neat and earthy", layers: 2, pieces: [["tee", "Smart-casual shirt", "#A55A33"], ["pants", "Chinos or trousers", "#8A7A5C"], SNK, ["glasses", "Sunglasses", "#2B2B2B"]] },
+    { slot: "Night", icon: "moon", title: "Safari camp night", feel: "Below 8 to 10°C", layers: 5, pieces: [["tee", "Warm sweater", "#7A2E3A"], ["jacket", "Puffer jacket", "#2F3A4F"], ["pants", "Jeans", "#3F5683"], ["beanie", "Beanie", "#C9A227"], ["scarf", "Muffler", "#B4553A"], ["shoe", "Closed shoes", "#3A2E26"]] } ] },
+  4: { palette: ["#FFFFFF", "#1E8A6B", "#B5542C", "#2C5AA0"], tip: "White, emerald, rust or royal blue pop against golden sandstone.", looks: [
+    { slot: "Morning", icon: "sun", title: "Royal Cenotaphs", feel: "Bold colour, light layer", layers: 2, pieces: [["tee", "Bold contrasting top", "#1E8A6B"], ["jacket", "Light jacket", "#E8E2D4"], ["pants", "Neutral trousers", "#3B3F4A"], SNK] },
+    { slot: "Afternoon", icon: "bus", title: "Five-hour bus ride", feel: "Relaxed and stretchy", layers: 2, pieces: [["tee", "Stretchy tee", "#9AA0A6"], ["jacket", "Soft hoodie", "#6B7280"], ["pants", "Joggers", "#3B3F4A"], SNK] } ] },
+  5: { palette: ["#F2C14E", "#FFFFFF", "#46506A", "#5C80AA"], tip: "White or yellow stands out against the Blue City and white marble.", looks: [
+    { slot: "Day", icon: "sun", title: "Mehrangarh and the Blue City", feel: "Vibrant or crisp white", layers: 1, pieces: [["tee", "Ethnic or fusion top, or crisp white or yellow", "#F2C14E"], ["pants", "Neutral bottoms", "#46506A"], ["shoe", "Sturdy sneakers", "#EDEAE4"]] },
+    { slot: "Evening", icon: "sunset", title: "Ghanta Ghar and Toorji Ka Jhalra", feel: "Slip on a layer", layers: 3, pieces: [["tee", "Same day top", "#F2C14E"], ["jacket", "Light pullover or denim jacket", "#5C80AA"], ["pants", "Same bottoms", "#46506A"]] } ] },
+  6: { palette: ["#E9E4D8", "#8A7A5C", "#6B7280", "#3B3F4A"], tip: "Change into the hoodie and joggers before boarding train 20483.", looks: [
+    { slot: "Day", icon: "sun", title: "Umaid Bhavan and Mandore Garden", feel: "Smart for palace photos", layers: 1, pieces: [["tee", "Crisp shirt or top", "#E9E4D8"], ["pants", "Chinos or jeans", "#8A7A5C"], SNK] },
+    { slot: "Night", icon: "train-front", title: "Return train", feel: "Cozy for the overnight ride", layers: 3, pieces: [["jacket", "Cozy hoodie", "#6B7280"], ["pants", "Joggers", "#3B3F4A"], SNK] } ] },
+  7: { palette: ["#CFE0DC", "#46506A", "#EDEAE4"], climate: "Mumbai feels around 30°C", tip: "Mumbai will feel much warmer than Rajasthan, so pack the layers away.", looks: [
+    { slot: "Arrival", icon: "sun", title: "Mumbai arrival", feel: "Light and breathable", layers: 1, pieces: [["tee", "Light breathable tee", "#CFE0DC"], ["pants", "Joggers or jeans", "#46506A"], SNK] } ] }
+};
+const garment = (t, c) => `<svg viewBox="0 0 64 64" aria-hidden="true" fill="${c}" stroke="rgba(0,0,0,.3)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${GARMENT[t]}</svg>`;
+
+function renderOutfitView() {
+  const d = TRIP_DAYS.find(x => x.day === state.outfitDay) || TRIP_DAYS[0], o = OUTFITS[d.day];
+  const tabs = TRIP_DAYS.map(x => `<button type="button" class="otab ${x.day === d.day ? "on" : ""}" data-outfit-day="${x.day}" aria-pressed="${x.day === d.day}"><b>Day ${x.day}</b><small>${x.shortDate}</small><span class="dots">${OUTFITS[x.day].palette.map(c => `<i style="background:${c}"></i>`).join("")}</span></button>`).join("");
+  const notes = d.outfits.map(x => x.text);
+  $("outfitView").innerHTML = `<div class="otabs" role="group" aria-label="Choose a day">${tabs}</div>
+    <div class="obody" style="${pal(d.day)}">
+      <aside class="oside"><div class="day-num">${String(d.day).padStart(2, "0")}</div>
+        <div class="when">${d.date}<br>${d.city}</div><h2 style="font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;font-size:1.65rem;line-height:1.15;margin:.5rem 0;font-weight:600">What to wear</h2>
+        <p class="sum">${d.headline}</p>
+        <div class="pal" aria-label="Colour palette">${o.palette.map(c => `<i style="background:${c}"></i>`).join("")}</div>
+        ${o.climate ? `<div class="climate"><i data-lucide="thermometer"></i>${o.climate}</div>` : ""}
+        <p class="tip">${o.tip}</p></aside>
+      <div>${o.looks.map((l, k) => `<div class="look"><div class="look-h"><span class="slot"><i data-lucide="${l.icon}"></i>${l.slot}</span><h3>${l.title}</h3>
+          <span class="layers" title="Layers needed">Layers ${[1, 2, 3, 4, 5].map(n => `<i class="${n <= l.layers ? "f" : ""}"></i>`).join("")}</span></div>
+        <p class="feel">${l.feel}</p>
+        <div class="pieces">${l.pieces.map(([t, n, c]) => `<div class="piece" style="background:color-mix(in srgb, ${c} 16%, #fff)">${garment(t, c)}<b>${n}</b><small>${TYPE_LABEL[t]}</small></div>`).join("")}</div>
+        ${notes[k] ? `<p class="onote">${notes[k]}</p>` : ""}</div>`).join("")}</div></div>`;
+  lucide.createIcons();
+}
+
+function renderAll() {
+  renderDayTabs(); renderCategoryChips();
+  const tl = state.activeView === "timeline";
+  $("timelineView").classList.toggle("hidden", !tl);
+  $("freeTimeView").classList.toggle("hidden", state.activeView !== "freetime");
+  $("outfitView").classList.toggle("hidden", state.activeView !== "outfits");
+  $("legend").style.display = tl ? "" : "none";
+  $("dayTabs").style.display = tl ? "" : "none";
+  $("filterBtn").style.display = tl ? "" : "none";
+  if (!tl) $("filterPanel").classList.remove("open");
+  document.querySelectorAll(".view-tab").forEach(b => b.classList.toggle("on", b.getAttribute("data-view") === state.activeView));
+  $("filterBtn").classList.toggle("on", state.selectedCategory !== "All" || !!state.searchQuery.trim() || !state.showBonus);
+  if (tl) renderTimelineView(); else if (state.activeView === "freetime") renderFreeTimeView(); else renderOutfitView();
+}
+
+window.addEventListener("scroll", () => {
+  const top = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+  $("scrollProgressBar").style.width = (h > 0 ? Math.min(100, top / h * 100) : 0) + "%";
+  const b = $("backToTopBtn");
+  b.classList.toggle("hidden", top <= 420); b.classList.toggle("inline-flex", top > 420);
+}, { passive: true });
+$("backToTopBtn").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+document.addEventListener("click", e => {
+  const v = e.target.closest(".view-tab");
+  if (v) { state.activeView = v.getAttribute("data-view"); renderAll(); window.scrollTo({ top: 0 }); return; }
+  const j = e.target.closest(".day-jump");
+  if (j) { const n = parseInt(j.getAttribute("data-jump-day"), 10); state.activeDayScroll = n; renderDayTabs(); const t = $("day-" + n); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+  const ot = e.target.closest(".otab");
+  if (ot) { state.outfitDay = parseInt(ot.getAttribute("data-outfit-day"), 10); renderOutfitView(); return; }
+  const c = e.target.closest(".cat-chip");
+  if (c) { state.selectedCategory = c.getAttribute("data-cat"); renderAll(); return; }
+  const l = e.target.closest(".open-lightbox");
+  if (l) { const i = parseInt(l.getAttribute("data-photo-idx"), 10); if (!Number.isNaN(i)) openLightbox(i); return; }
+  if (e.target.closest("#filterBtn")) { const o = $("filterPanel").classList.toggle("open"); $("filterBtn").setAttribute("aria-expanded", o); }
+});
+$("searchInput").addEventListener("input", e => { state.searchQuery = e.target.value; state.activeView = "timeline"; renderAll(); });
+$("bonusToggle").addEventListener("change", e => { state.showBonus = e.target.checked; renderAll(); });
+    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+    document.getElementById("lightboxPrev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lightboxNext").addEventListener("click", () => stepLightbox(1));
+    document.getElementById("lightboxModal").addEventListener("click", e => {
+      if (e.target.id === "lightboxModal") closeLightbox();
+    });
+
+    document.getElementById("lightboxImg").addEventListener("error", function () {
+      const fb = this.getAttribute("data-fallback");
+      if (fb && this.src !== fb) {
+        this.src = fb;
+      }
+    });
+
+    document.addEventListener("keydown", e => {
+      const modal = document.getElementById("lightboxModal");
+      if (modal.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+renderAll();
+lucide.createIcons();
+</script>
+</body>
+</html>
